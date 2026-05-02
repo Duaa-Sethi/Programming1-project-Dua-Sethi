@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Omnibook-14\\OneDrive - John Abbott College\\Fall 2025\\Programming 1 Fall 2025\\GameProject-Prog1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{661AD816-F3EC-4243-A056-E616F0D6985D}|GameProject-Prog1\\GameProject-Prog1.csproj|c:\\users\\omnibook-14\\onedrive - john abbott college\\fall 2025\\programming 1 fall 2025\\gameproject-prog1\\gameproject-prog1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{661AD816-F3EC-4243-A056-E616F0D6985D}|GameProject-Prog1\\GameProject-Prog1.csproj|solutionrelative:gameproject-prog1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Omnibook-14\\OneDrive - John Abbott College\\Fall 2025\\Programming 1 Fall 2025\\GameProject-Prog1\\GameProject-Prog1\\Program.cs",
+              "RelativeDocumentMoniker": "GameProject-Prog1\\Program.cs",
+              "ToolTip": "C:\\Users\\Omnibook-14\\OneDrive - John Abbott College\\Fall 2025\\Programming 1 Fall 2025\\GameProject-Prog1\\GameProject-Prog1\\Program.cs",
+              "RelativeToolTip": "GameProject-Prog1\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwEoBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:25:51.674Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
